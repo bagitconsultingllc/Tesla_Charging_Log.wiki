@@ -12,7 +12,7 @@ Monthly summary of statistics.
 
 Set the number of miles and the Odometer reading and press either the "Hour Charge" or "Percentage Charge" buttons to record a row in the monthly spreadsheet. On the first time you use the log in a new month, the spreadsheet will generate a new monthly sheet and insert a new row in the Summary Tab for the new month. Use the "Clear Current Row" button to remove a row recorded today from the monthly log Tab.
 
-![](RackMultipart20240201-1-t0d6tb_html_f911d9fa62a7114d.png)
+![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/3bd25b41-637a-4791-92dd-a6caadd6146f)
 
 ## Charge\_Calculator Tab (Hidden Columns – Configuration and Settings)
 
@@ -22,37 +22,37 @@ I had a real issue determining Kw of charging per hour. In the first calculation
 
 The app drops charging statistics after 31 days or a year. It doesn't give you any other options. I recommend using a Watt meter to track your electricity usage. Or you just don't know how much you are using.
 
-![](RackMultipart20240201-1-t0d6tb_html_9430d74e9f12a827.png)
+![configuration_settings_hidden_cells](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/9a355937-adde-40ef-a040-e7abd5f6d746)
 
 ## Cell Names
 
 These are the cells that have names referenced in formulas.
 
-![](RackMultipart20240201-1-t0d6tb_html_26a8587bec40d290.png)
+![cell_names](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/232aeb44-4f03-4925-a237-c761383e367e)
 
 ## Charging\_Log-yyyy-m Tab
 
 This is the layout of the monthly log sheet. When I was filling this out manually, the green rows were those that I needed to fill in before starting charging and the red ones were the ones I couldn't fill out until charging was done. The green rows should be correct. The red rows should be reviewed after the charge is finished. The values out of the charge calculator are estimates and should be correct but may not match the values in the app every time. The blue columns are formulas and should never be touched.
 
-![](RackMultipart20240201-1-t0d6tb_html_e305180f1e500588.png)
+![charging_log_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/98f72214-6f3b-44db-a2bc-bc0a99fa3322)
 
 ## Charging\_Log-yyyy-m Tab (Hidden Columns)
 
-These columns
+These columns perform some intermediate calculations to make the formulas simpler.
 
-![](RackMultipart20240201-1-t0d6tb_html_9c9782346e8078f1.png)
+![charging_log_hidden_cells](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/de616cfc-4c8f-410a-8dad-7f2537f07ac6)
 
 ## License Terms Tab
 
-This tab is self-explanatory. The MIT Open Source license allows any use of the spreadsheet as long as the copyright and license information is distributed along with the spreadsheet.
+The MIT Open Source license allows any use of the spreadsheet as long as the copyright and license information is distributed along with the spreadsheet.
 
-![](RackMultipart20240201-1-t0d6tb_html_38709377cc5707c8.png)
+![license_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/56d2ce6f-882d-430f-b74c-0f20945ab95b)
 
 ## Release Notes Tab
 
 This page shows features added in each release of the spreadsheet.
 
-![](RackMultipart20240201-1-t0d6tb_html_3b9bceeec4954d9c.png)
+![version_history_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/669af874-5d05-4ad1-8241-63c54f66f550)
 
 ## License Terms
 
