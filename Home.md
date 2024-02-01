@@ -6,7 +6,7 @@ This spreadsheet keeps track of your charging statistics. It attempts to be more
 
 Monthly summary of statistics.
 
-![](RackMultipart20240201-1-t0d6tb_html_d36340c0b7522d44.png)
+![summary_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/dacb79e8-c902-4d14-b944-7e397118ce48)
 
 ## Charge\_Calculator Tab
 
