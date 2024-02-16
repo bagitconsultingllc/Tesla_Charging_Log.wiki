@@ -12,7 +12,7 @@ Monthly summary of statistics.
 
 Set the number of miles and the Odometer reading, check the Home or Other option box. The home rate is determined by the values on the Hidden Rate sheet. The other rate allows you to fill in any other value. Press either the "Hour Charge" or "Percentage Charge" buttons to record a row in the monthly spreadsheet. I have used the other box with zero rates to reflect free super charging during the first six months of ownership. On the first time you use the log in a new month, the spreadsheet will generate a new monthly sheet and insert a new row in the Summary Tab for the new month. Use the "Clear Current Row" button to remove a row recorded today from the monthly log Tab.
 
-![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/893b2133-4824-47ed-a992-35249cb820cb)
+![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/dfc7630b-4fee-4d2d-bad1-6c80d494c02b)
 
 ## Charge\_Calculator Tab (Hidden Columns – Configuration and Settings)
 
