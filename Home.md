@@ -10,9 +10,9 @@ Monthly summary of statistics.
 
 ## Charge\_Calculator Tab
 
-Set the number of miles and the Odometer reading and press either the "Hour Charge" or "Percentage Charge" buttons to record a row in the monthly spreadsheet. On the first time you use the log in a new month, the spreadsheet will generate a new monthly sheet and insert a new row in the Summary Tab for the new month. Use the "Clear Current Row" button to remove a row recorded today from the monthly log Tab.
+Set the number of miles and the Odometer reading, check the Home or Other option box. The home rate is determined by the values on the Hidden Rate sheet. The other rate allows you to fill in any other value. Press either the "Hour Charge" or "Percentage Charge" buttons to record a row in the monthly spreadsheet. I have used the other box with zero rates to reflect free super charging during the first six months of ownership. On the first time you use the log in a new month, the spreadsheet will generate a new monthly sheet and insert a new row in the Summary Tab for the new month. Use the "Clear Current Row" button to remove a row recorded today from the monthly log Tab.
 
-![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/3bd25b41-637a-4791-92dd-a6caadd6146f)
+![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/893b2133-4824-47ed-a992-35249cb820cb)
 
 ## Charge\_Calculator Tab (Hidden Columns – Configuration and Settings)
 
@@ -22,7 +22,7 @@ I had a real issue determining Kw of charging per hour. In the first calculation
 
 The app drops charging statistics after 31 days or a year. It doesn't give you any other options. I recommend using a Watt meter to track your electricity usage. Or you just don't know how much you are using.
 
-![configuration_settings_hidden_cells](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/9a355937-adde-40ef-a040-e7abd5f6d746)
+![configuration_settings_hidden_cells](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/35f66e1e-42fd-4360-9764-9a87d9a7d836)
 
 ## Cell Names
 
