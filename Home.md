@@ -52,7 +52,7 @@ The MIT Open Source license allows any use of the spreadsheet as long as the cop
 
 This page shows features added in each release of the spreadsheet.
 
-![version_history_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/669af874-5d05-4ad1-8241-63c54f66f550)
+![version_history_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/226300f6-a392-4356-90f2-2fc5508d2410)
 
 ## License Terms
 
