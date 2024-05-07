@@ -12,7 +12,9 @@ Monthly summary of statistics.
 
 Set the number of miles and the Odometer reading, check the Home or Other option box. The home rate is determined by the values on the Hidden Rate sheet. The other rate allows you to fill in any other value. Press either the "Hour Charge" or "Percentage Charge" buttons to record a row in the monthly spreadsheet. I have used the other box with zero rates to reflect free super charging during the first six months of ownership. On the first time you use the log in a new month, the spreadsheet will generate a new monthly sheet and insert a new row in the Summary Tab for the new month. Use the "Clear Current Row" button to remove a row recorded today from the monthly log Tab.
 
-![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/dfc7630b-4fee-4d2d-bad1-6c80d494c02b)
+Originally, I was charging the car at home. I had the charge start time set for 9:00 PM because that is when the cheaper electric rates cut in for my utility (Ameren). I started using my free super charging, so I charge mostly during the day. I added a charge start time field to the charge calculator screen to accomidate starting the charge at any time. This field is set by default to 9:00 PM. You can change it and push either the "hour charge" or "percent charge" buttons. The start time will be set to the correct value on the log sheet. Once the start time is set on the log sheet, it will revert to the 9:00 PM default. 
+
+![charge_calculator_tab](https://github.com/bagitconsultingllc/Tesla_Charging_Log/assets/158067829/8b8af74a-f1b3-43d2-85bb-c7cd6dc2566b)
 
 ## Charge\_Calculator Tab (Hidden Columns – Configuration and Settings)
 
